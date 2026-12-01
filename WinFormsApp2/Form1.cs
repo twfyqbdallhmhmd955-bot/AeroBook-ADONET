@@ -1330,8 +1330,7 @@ namespace WinFormsApp2
             // Top navigation links
             navHome = NavLabel("Home", () => { });
             navBook = NavLabel("Book a flight", ShowBooking);
-            navPrepare = NavLabel("Prepare & Travel", () => ComingSoon("Prepare & Travel"));
-            navContact = NavLabel("Contact", () => ComingSoon("Contact"));
+            navPrepare = NavLabel("Database", () => { using (var f = new DatabaseForm()) f.ShowDialog(this); }); navContact = NavLabel("Contact", () => ComingSoon("Contact"));
             navBlog = NavLabel("Dashboard", ShowDashboard);   // CHANGED: opens the statistics dashboard
 
             lblWelcome = NewLabel("", new Font("Segoe UI", 10F), Color.White);
